@@ -1,0 +1,23 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0a0a12;
+  overflow: hidden;
+}
+
+#stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+#game {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  background: #000;
+  /* Scaled up by JS to fit the window while keeping the 640x500 aspect. */
+  box-shadow: 0 0 60px rgba(80, 120, 255, 0.25);
+  outline: none;
+}
